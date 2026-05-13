@@ -1,0 +1,304 @@
+/* index.module.css */
+/* Homepage styles for the Digital Garden */
+
+.main {
+  background-color: #000000;
+  min-height: 100vh;
+}
+
+/* ===================== */
+/*        HERO           */
+/* ===================== */
+
+.hero {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10rem 9% 5rem;
+  background-color: #000000;
+}
+
+.heroContent {
+  max-width: 800px;
+}
+
+.heroEyebrow {
+  font-size: 1.4rem;
+  color: #666666;
+  letter-spacing: 0.1em;
+  margin-bottom: 1.5rem;
+  font-family: 'Courier New', monospace;
+}
+
+.heroContent h1 {
+  font-size: 6rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 2rem;
+}
+
+.accent {
+  color: #9b7fd4;
+}
+
+.accentLink {
+  color: #9b7fd4 !important;
+  border-bottom: 1px solid rgba(155, 127, 212, 0.4);
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.accentLink:hover {
+  color: #b89fe2 !important;
+  border-bottom-color: #b89fe2;
+}
+
+.heroDesc {
+  font-size: 1.8rem;
+  color: #cccccc;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+.heroSub {
+  font-size: 1.4rem;
+  color: #666666;
+  letter-spacing: 0.05em;
+  margin-bottom: 3rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+.heroCta {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.btnPrimary {
+  display: inline-block;
+  padding: 1rem 2.8rem;
+  background-color: transparent;
+  border-radius: 4rem;
+  font-size: 1.5rem;
+  color: #9b7fd4;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  border: 2px solid #9b7fd4;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+}
+
+.btnPrimary:hover {
+  background-color: #9b7fd4;
+  color: #000000;
+  box-shadow: 0 0 25px rgba(155, 127, 212, 0.4);
+  transform: scale(1.03);
+  text-decoration: none;
+}
+
+.btnSecondary {
+  display: inline-block;
+  padding: 1rem 2.8rem;
+  background-color: transparent;
+  border-radius: 4rem;
+  font-size: 1.5rem;
+  color: #ffffff;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  border: 2px solid #444444;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+}
+
+.btnSecondary:hover {
+  background-color: #ffffff;
+  color: #000000;
+  border-color: #ffffff;
+  transform: scale(1.03);
+  text-decoration: none;
+}
+
+/* ===================== */
+/*       DIVIDER         */
+/* ===================== */
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 2rem 9%;
+  width: calc(100% - 18%);
+}
+
+.dividerLine {
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #9b7fd4, transparent);
+  flex-grow: 1;
+  max-width: 300px;
+}
+
+.dividerIcon {
+  font-size: 2rem;
+  margin: 0 1.5rem;
+}
+
+/* ===================== */
+/*       GRID SECTION    */
+/* ===================== */
+
+.gridSection {
+  padding: 4rem 9%;
+  background-color: #000000;
+}
+
+.gridTitle {
+  font-size: 3rem;
+  font-weight: 600;
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 3rem;
+  text-align: left;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2.5rem;
+}
+
+.card {
+  background-color: #1c1c1c;
+  border: 1px solid #2a2a2a;
+  border-left: 4px solid #9b7fd4;
+  border-radius: 10px;
+  padding: 2.5rem;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-decoration: none !important;
+  display: block;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.04);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(155, 127, 212, 0.2);
+  text-decoration: none !important;
+}
+
+.cardIcon {
+  font-size: 3rem;
+  margin-bottom: 1.2rem;
+  display: block;
+}
+
+.card h3 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #9b7fd4;
+  margin-bottom: 1rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+.card p {
+  font-size: 1.4rem;
+  color: #aaaaaa;
+  line-height: 1.7;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===================== */
+/*       ABOUT BLURB     */
+/* ===================== */
+
+.about {
+  padding: 4rem 9% 6rem;
+  background-color: #000000;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.about p {
+  font-size: 1.6rem;
+  color: #888888;
+  line-height: 1.8;
+  max-width: 600px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.mainSiteLink {
+  font-size: 1.4rem;
+  color: #555555;
+  text-decoration: none;
+  border-bottom: 1px solid #333333;
+  transition: all 0.2s ease;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 0.03em;
+}
+
+.mainSiteLink:hover {
+  color: #9b7fd4;
+  border-bottom-color: #9b7fd4;
+  text-decoration: none;
+}
+
+/* ===================== */
+/*       MOBILE          */
+/* ===================== */
+
+@media (max-width: 996px) {
+  .hero {
+    padding: 12rem 5% 5rem;
+    min-height: 70vh;
+  }
+
+  .heroContent h1 {
+    font-size: 4rem;
+  }
+
+  .heroDesc {
+    font-size: 1.6rem;
+  }
+
+  .gridSection {
+    padding: 3rem 5%;
+  }
+
+  .divider {
+    margin: 2rem 5%;
+    width: calc(100% - 10%);
+  }
+
+  .about {
+    padding: 3rem 5% 5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .heroContent h1 {
+    font-size: 3.2rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .heroCta {
+    flex-direction: column;
+  }
+
+  .btnPrimary,
+  .btnSecondary {
+    text-align: center;
+  }
+}

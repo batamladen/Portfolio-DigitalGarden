@@ -1,0 +1,136 @@
+/* PostsGrid.module.css */
+/* Shared styles for ArticlesGrid and BlogGrid */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2.5rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background-color: #1c1c1c;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+  overflow: hidden;
+  text-decoration: none !important;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.03);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(155, 127, 212, 0.2);
+  border-color: #9b7fd4;
+  text-decoration: none !important;
+}
+
+/* Cover image */
+.coverWrapper {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background-color: #0d0d0d;
+}
+
+.cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+  display: block;
+}
+
+.card:hover .cover {
+  transform: scale(1.05);
+}
+
+/* Card body */
+.cardBody {
+  padding: 1.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  flex: 1;
+}
+
+.cardTitle {
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: #ffffff !important;
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.card:hover .cardTitle {
+  color: #9b7fd4 !important;
+}
+
+.cardDesc {
+  font-size: 1.3rem;
+  color: #888888;
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Tags */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: auto;
+  padding-top: 0.8rem;
+}
+
+.tag {
+  font-size: 1.2rem;
+  color: #9b7fd4;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.card:hover .tag {
+  color: #b89fe2;
+}
+
+/* Empty state */
+.empty {
+  margin-top: 2rem;
+  padding: 4rem 2rem;
+  text-align: center;
+  border: 1px dashed #2a2a2a;
+  border-radius: 10px;
+}
+
+.empty p {
+  font-size: 1.4rem;
+  color: #555555;
+  font-family: 'Poppins', sans-serif;
+}
+
+.empty code {
+  background: #1c1c1c;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  color: #9b7fd4;
+  font-size: 1.2rem;
+}
+
+.cardDate {
+  font-size: 1.2rem;
+  color: #555555;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

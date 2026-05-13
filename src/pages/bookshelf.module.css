@@ -1,0 +1,483 @@
+/* bookshelf.module.css */
+
+.main {
+  background-color: #000000;
+  min-height: 100vh;
+  padding: 8rem 9% 6rem;
+}
+
+/* ===================== */
+/*       HEADER          */
+/* ===================== */
+
+.header {
+  margin-bottom: 3rem;
+}
+
+.header h1 {
+  font-size: 5rem;
+  font-weight: 700;
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 0.8rem;
+}
+
+.subtitle {
+  font-size: 1.6rem;
+  color: #888888;
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 2.5rem;
+}
+
+/* ===================== */
+/*        TABS           */
+/* ===================== */
+
+.tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 2px solid #222222;
+  margin-bottom: 0;
+}
+
+.tab {
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+  padding: 1rem 2.5rem;
+  font-size: 1.6rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  color: #666666;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  letter-spacing: 0.02em;
+}
+
+.tab:hover {
+  color: #9b7fd4;
+}
+
+.tabActive {
+  color: #9b7fd4;
+  border-bottom: 3px solid #9b7fd4;
+}
+
+.tabContent {
+  padding-top: 3rem;
+}
+
+/* ===================== */
+/*    BOOKS SECTION      */
+/* ===================== */
+
+.booksSection {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Status filter buttons */
+.bookFilters {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.filterBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 0.7rem 1.8rem;
+  background-color: transparent;
+  border: 2px solid #333333;
+  border-radius: 4rem;
+  color: #888888;
+  font-size: 1.3rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filterBtn:hover {
+  border-color: #9b7fd4;
+  color: #9b7fd4;
+}
+
+.filterBtnActive {
+  border-color: #9b7fd4;
+  color: #9b7fd4;
+  background-color: rgba(155, 127, 212, 0.08);
+}
+
+.filterCount {
+  background-color: rgba(155, 127, 212, 0.15);
+  color: #9b7fd4;
+  border-radius: 10px;
+  padding: 0.1rem 0.7rem;
+  font-size: 1.1rem;
+}
+
+/* Table */
+.tableWrapper {
+  overflow-x: auto;
+  border-radius: 10px;
+  border: 1px solid #222222;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.4rem;
+}
+
+.th {
+  background-color: #111111;
+  color: #888888;
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 1.4rem 1.8rem;
+  text-align: left;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  border-bottom: 1px solid #222222;
+  transition: color 0.2s ease;
+}
+
+.th:hover {
+  color: #9b7fd4;
+}
+
+.sortIcon {
+  color: #444444;
+  margin-left: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.sortIconActive {
+  color: #9b7fd4;
+  margin-left: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.tr {
+  border-bottom: 1px solid #1a1a1a;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.tr:hover {
+  background-color: rgba(155, 127, 212, 0.05);
+}
+
+.trExpanded {
+  background-color: rgba(155, 127, 212, 0.08);
+}
+
+.tr:last-child {
+  border-bottom: none;
+}
+
+.td {
+  padding: 1.4rem 1.8rem;
+  color: #cccccc;
+  vertical-align: middle;
+}
+
+.tdTitle {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.statusBadge {
+  display: inline-block;
+  padding: 0.3rem 1rem;
+  border-radius: 20px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Stars */
+.stars {
+  color: #9b7fd4;
+  font-size: 1.4rem;
+  letter-spacing: 0.1em;
+}
+
+.starFilled {
+  color: #9b7fd4;
+}
+
+.starEmpty {
+  color: #333333;
+}
+
+.noRating {
+  color: #444444;
+}
+
+/* Notes expanded row */
+.notesRow {
+  background-color: #0d0d0d;
+}
+
+.notesTd {
+  padding: 1.2rem 1.8rem;
+  font-size: 1.3rem;
+  color: #aaaaaa;
+  border-bottom: 1px solid #1a1a1a;
+  font-style: italic;
+}
+
+.notesLabel {
+  color: #9b7fd4;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.tableHint {
+  font-size: 1.2rem;
+  color: #444444;
+  font-family: 'Poppins', sans-serif;
+  text-align: right;
+  margin-top: 0.5rem;
+}
+
+/* ===================== */
+/*   DRAWINGS GRID       */
+/* ===================== */
+
+.drawingsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 2rem;
+}
+
+.drawingCard {
+  background-color: #111111;
+  border: 1px solid #222222;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.drawingCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(155, 127, 212, 0.15);
+  border-color: #9b7fd4;
+}
+
+.drawingImgWrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background-color: #0d0d0d;
+}
+
+.drawingImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+  display: block;
+}
+
+.drawingCard:hover .drawingImg {
+  transform: scale(1.05);
+}
+
+.drawingOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.drawingCard:hover .drawingOverlay {
+  opacity: 1;
+}
+
+.drawingOverlayIcon {
+  font-size: 3rem;
+}
+
+.drawingInfo {
+  padding: 1.2rem 1.5rem;
+}
+
+.drawingTitle {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  margin: 0 0 0.3rem;
+}
+
+.drawingDate {
+  font-size: 1.2rem;
+  color: #666666;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+}
+
+/* ===================== */
+/*      LIGHTBOX         */
+/* ===================== */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.92);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  backdrop-filter: blur(4px);
+}
+
+.lightboxContent {
+  position: relative;
+  max-width: 90vw;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.lightboxClose {
+  position: absolute;
+  top: -4rem;
+  right: 0;
+  background: transparent;
+  border: 1px solid #444444;
+  color: #ffffff;
+  font-size: 1.8rem;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+.lightboxClose:hover {
+  background: #9b7fd4;
+  border-color: #9b7fd4;
+}
+
+.lightboxImg {
+  max-width: 100%;
+  max-height: 75vh;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 0 60px rgba(155, 127, 212, 0.2);
+}
+
+.lightboxMeta {
+  text-align: center;
+}
+
+.lightboxTitle {
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  margin: 0 0 0.3rem;
+}
+
+.lightboxDate {
+  font-size: 1.3rem;
+  color: #666666;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+}
+
+/* ===================== */
+/*     EMPTY STATE       */
+/* ===================== */
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8rem 2rem;
+  text-align: center;
+  gap: 1rem;
+}
+
+.emptyIcon {
+  font-size: 5rem;
+}
+
+.emptyState p {
+  font-size: 1.6rem;
+  color: #666666;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+}
+
+.emptyHint {
+  font-size: 1.3rem !important;
+  color: #444444 !important;
+}
+
+.emptyHint code {
+  background: #1c1c1c;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  color: #9b7fd4;
+  font-size: 1.2rem;
+}
+
+/* ===================== */
+/*       MOBILE          */
+/* ===================== */
+
+@media (max-width: 996px) {
+  .main {
+    padding: 10rem 5% 5rem;
+  }
+
+  .header h1 {
+    font-size: 3.5rem;
+  }
+
+  .drawingsGrid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .tab {
+    font-size: 1.4rem;
+    padding: 0.8rem 1.8rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .drawingsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .th, .td {
+    padding: 1rem 1.2rem;
+  }
+}
